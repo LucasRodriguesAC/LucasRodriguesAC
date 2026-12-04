@@ -100,7 +100,7 @@ Especificação técnica para contratar consultorias e fornecedores.
 </details>
 
 <a name="instrumentos"></a>
-<p><img src="assets/ferramentas.svg" width="100%" alt="04 · Instrumentos: TypeScript, JavaScript, React, Node.js, Python, PHP, Java, HTML e CSS; Claude e QGIS; Git, GitHub Actions, Linux, Vite e Three.js."></p>
+<p><img src="assets/ferramentas.svg" width="100%" alt="04 · Instrumentos: TypeScript, JavaScript, React, Node.js, Python, PHP, HTML e CSS; Claude e QGIS; Git, Linux, Vite e Three.js."></p>
 
 <a name="projetos"></a>
 <br>
