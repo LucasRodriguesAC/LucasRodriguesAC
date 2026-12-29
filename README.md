@@ -160,7 +160,7 @@ Dados abertos do Brasil num painel só: municípios, rios, estações e áreas u
 Aperte uma área para ver o que uso e onde usei.
 
 <details name="ferramentas" open>
-<summary><a name="area-gestao"><img src="assets/area-gestao.svg" width="90%" alt="Planejamento e gestão"></a></summary>
+<summary><a name="area-gestao"><img src="assets/area-gestao.svg" width="90%" align="absmiddle" alt="Planejamento e gestão"></a></summary>
 <br>
 <a name="painel-gestao"><img src="assets/painel-gestao.svg" width="100%" alt="VentureOPS, ClickUp, Trello, Notion, Figma, Office"></a>
 
@@ -170,7 +170,7 @@ Aperte uma área para ver o que uso e onde usei.
 </details>
 
 <details name="ferramentas">
-<summary><a name="area-geo"><img src="assets/area-geo.svg" width="90%" alt="Geoprocessamento"></a></summary>
+<summary><a name="area-geo"><img src="assets/area-geo.svg" width="90%" align="absmiddle" alt="Geoprocessamento"></a></summary>
 <br>
 <a name="painel-geo"><img src="assets/painel-geo.svg" width="100%" alt="QGIS, PostGIS, Leaflet, Protomaps, GeoJSON, GeoPandas, OpenStreetMap, Google Earth, Mapbox"></a>
 
@@ -180,7 +180,7 @@ Aperte uma área para ver o que uso e onde usei.
 </details>
 
 <details name="ferramentas">
-<summary><a name="area-dados"><img src="assets/area-dados.svg" width="90%" alt="Dados e painéis"></a></summary>
+<summary><a name="area-dados"><img src="assets/area-dados.svg" width="90%" align="absmiddle" alt="Dados e painéis"></a></summary>
 <br>
 <a name="painel-dados"><img src="assets/painel-dados.svg" width="100%" alt="Python, pandas, NumPy, Jupyter, Power BI, Looker Studio, Chart.js"></a>
 
@@ -190,7 +190,7 @@ Aperte uma área para ver o que uso e onde usei.
 </details>
 
 <details name="ferramentas">
-<summary><a name="area-ia"><img src="assets/area-ia.svg" width="90%" alt="IA generativa"></a></summary>
+<summary><a name="area-ia"><img src="assets/area-ia.svg" width="90%" align="absmiddle" alt="IA generativa"></a></summary>
 <br>
 <a name="painel-ia"><img src="assets/painel-ia.svg" width="100%" alt="Claude, OpenAI, Gemini, Ollama, Hugging Face, n8n"></a>
 
@@ -200,7 +200,7 @@ Aperte uma área para ver o que uso e onde usei.
 </details>
 
 <details name="ferramentas">
-<summary><a name="area-visao"><img src="assets/area-visao.svg" width="90%" alt="Visão computacional"></a></summary>
+<summary><a name="area-visao"><img src="assets/area-visao.svg" width="90%" align="absmiddle" alt="Visão computacional"></a></summary>
 <br>
 <a name="painel-visao"><img src="assets/painel-visao.svg" width="100%" alt="PyTorch, OpenCV, YOLO, TensorFlow.js"></a>
 
@@ -210,7 +210,7 @@ Aperte uma área para ver o que uso e onde usei.
 </details>
 
 <details name="ferramentas">
-<summary><a name="area-dev"><img src="assets/area-dev.svg" width="90%" alt="Desenvolvimento"></a></summary>
+<summary><a name="area-dev"><img src="assets/area-dev.svg" width="90%" align="absmiddle" alt="Desenvolvimento"></a></summary>
 <br>
 <a name="painel-dev"><img src="assets/painel-dev.svg" width="100%" alt="TypeScript, JavaScript, HTML, CSS, React, Node.js, PHP, Scriptcase, Three.js, GSAP, Vite, Playwright, PostgreSQL, Supabase, Docker, Linux, DigitalOcean, Git, GitHub"></a>
 
